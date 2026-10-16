@@ -442,6 +442,9 @@ SURGERY_INCISION:
 TRAUMATIC_SHOCK:
   url: /afflictions/surgery/traumatic_shock
   image: /images/base_neurotrauma/afflictions/surgery/traumatic_shock.png
+CLEANING_CAVITY:
+  url: /afflictions/surgery/cleaning_cavity
+  image: /images/base_neurotrauma/afflictions/surgery/cleaning_cavity.png
 
 # Symptoms
 ABDOMINAL_DISCOMFORT:
@@ -522,6 +525,9 @@ WEAKNESS:
 WHEEZING:
   url: /afflictions/symptoms/wheezing
   image: /images/base_neurotrauma/afflictions/symptoms/wheezing.png
+INFECTED_STOMACH_CAVITY:
+  url: /afflictions/torso/infected_stomach_cavity
+  image: /images/base_neurotrauma/afflictions/torso/vanilla_organ_damage.png
 
 # Torso
 ANALGESIA:
@@ -805,6 +811,9 @@ ORGAN_TRANSPLANT_SURGERY:
 OSTEOSYNTHETIC_SURGERY:
   url: /procedures/osteosynthetic_surgery
   image: /images/base_neurotrauma/afflictions/procedures/osteosynthetic_surgery.png
+INFECTED_STOMACH_CAVITY_SURGERY:
+  url: /procedures/infected_stomach_cavity_surgery
+  image: /images/base_neurotrauma/afflictions/surgery/cleaning_cavity.png
 
 # MECHANICS
 CONFIGURATION_MENU:
