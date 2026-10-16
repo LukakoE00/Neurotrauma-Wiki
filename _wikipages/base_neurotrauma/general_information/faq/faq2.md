@@ -11,5 +11,5 @@ blocks:
     header: "Explanation:"
     order: 1
     text: |
-      Either join the [Discord server](https://discord.com/invite/4Yku7qPCYN) to report the issue, or leave a comment on the [Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3190189044).
+      Either join the [Discord server](https://discord.com/invite/4Yku7qPCYN) to report the issue, or leave a comment on the [Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3744761298).
 ---
